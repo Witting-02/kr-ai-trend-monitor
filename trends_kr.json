@@ -1,5 +1,255 @@
 [
   {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUmtkRXFVb0NVb2lfQWNQeVp6djFxb2lPbEtVUG1ZdDBOTDVWdlZmTzZpLU9fMzBVcDQ4TzZ4Zl9FbXNLdmhVZ1FKby0yR3laN3p6UjVqTS1PbGh1WWtCVkRFaDhTSXVsR3RleGthbw?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "“트럼프, 극단적 거래주의로 회귀…전작권 전환에도 대가 요구할 수도” - 한겨레",
+    "snippet": "发布时间: Sat, 19 Dec 2026 23:57:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMib0FVX3lxTFBSUmtkRXFVb0NVb2lfQWNQeVp6djFxb2lPbEtVUG1ZdDBOTDVWdlZmTzZpLU9fMzBVcDQ4TzZ4Zl9FbXNLdmhVZ1FKby0yR3laN3p6UjVqTS1PbGh1WWtCVkRFaDhTSXVsR3RleGthbw?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892879+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "[일요진단 라이브] 대법원장 탄핵…헌법학자 판단은? - KBS 뉴스",
+    "snippet": "发布时间: Sat, 19 Dec 2026 22:59:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBybDRISm5EMUxDT1M4cnNGemZneHN4YXdJUXFpbldjZ3ZlTUwtWjM0ck5lUnE3YUl4eGx3VnRGMGk3bjdmYzVyT2p4SUVmZm4zUkcwYzRRS2R2Ym8?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892896+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "[속보]대전 숙박업소 화재로 32명 부상···30대 여성 의식불명 - 경향신문",
+    "snippet": "发布时间: Sat, 19 Dec 2026 01:47:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE9ZbzhpUkpXbW5FaFBBOHJRYlNuM2ZBRkFHenJDTWRWak9aNHJQZHZvNENZREx1QVFjdmcxSExMekJqaldUa3Nyd1RQT29xZjlycUVwcnBCRDVBQdIBX0FVX3lxTE1SQXBhbTFic0pQYnEzN3hRRlIyNnotMG5zbVpSWjFUZVhkZzJSbzMyYzJybW5ISVFXaXZJcnZOOTZBNnBYLTBCQ05pbUF1eVZZY01TbDFzYS1WU1kxczRv?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892900+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVEdDdjd6dmJnU2tKdGhSdHQ1SEljY0tVM1VsRWZWVVRrOGlHYkU4aHBQOFZaN2tZZzM1SGJwcTg4TklCMEZCdXUzSHpVaWp1OFBCZVQwMGVnQnYtN0RVNzNaQVBmRlE?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "미, 일본 안보문서 개정에 \"미일동맹 강화에 진전\" 환영 - 연합뉴스TV",
+    "snippet": "发布时间: Sat, 19 Dec 2026 18:23:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE9ZVEdDdjd6dmJnU2tKdGhSdHQ1SEljY0tVM1VsRWZWVVRrOGlHYkU4aHBQOFZaN2tZZzM1SGJwcTg4TklCMEZCdXUzSHpVaWp1OFBCZVQwMGVnQnYtN0RVNzNaQVBmRlE?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892902+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lMUFiUmRHcUxKdFI3dWhFSEhYWXI2VUtXTE95UGlXUVlwUXJrQlp1aXJLSXhDeFB3X0Vkb0t4UnJ2UDkxU1lJdnlVRUhTM0tQOWhESFVOdFA3c3ZVTE1oYUhkWndQbTA?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "\"호르무즈 선박 피폭, 기뢰라는 이란 주장은 근거 희박\" - 연합뉴스TV",
+    "snippet": "发布时间: Sat, 19 Dec 2026 18:25:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5lMUFiUmRHcUxKdFI3dWhFSEhYWXI2VUtXTE95UGlXUVlwUXJrQlp1aXJLSXhDeFB3X0Vkb0t4UnJ2UDkxU1lJdnlVRUhTM0tQOWhESFVOdFA3c3ZVTE1oYUhkWndQbTA?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892904+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "내일 더 춥다, 서울 아침 영하 6도…강원·경북에는 눈·비 - 한겨레",
+    "snippet": "发布时间: Sat, 19 Dec 2026 11:01:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTFBqX2NpZFAydUFJVzhFeG5nSVA1WjZrVXhFWnc2dUM1LVhia040LTVOWnJTdUZzNmtIVE1XTVNIWTF0NHRHRFhFWnBuYXctQXFsNUZXMEh6YWU0bHNwOVR3TmlXTXAzZ0NWeFE?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892906+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlemdJV2NvWEFkazR1SWI4SGJ6eGY1eG5ZajFabXpaNWFYa3l0a0FuOGdfR2s3UFY4SEMtdktKWlNUQm1RbldIVWJ1aFhhQ28wWmxPNzR3RVJXZ1c2QjYycW15a1I?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "[단독] 李대통령 모교 중앙대도…21일 '조희대 탄핵' 학생총회 개최 - 뉴스1",
+    "snippet": "发布时间: Sat, 19 Dec 2026 06:40:54 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiZEFVX3lxTFBlemdJV2NvWEFkazR1SWI4SGJ6eGY1eG5ZajFabXpaNWFYa3l0a0FuOGdfR2s3UFY4SEMtdktKWlNUQm1RbldIVWJ1aFhhQ28wWmxPNzR3RVJXZ1c2QjYycW15a1I?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892909+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWHhVTXMyU3A4Q0h0WnlsaE9HbV9FN19WRm9MaWR1ZlJjYXhZMWltaG5XcmQwRjJvdGZxTXYxLVlMRTU0RHN0YXZKQldzYUtOQmd1YVYwYUxQT0HSAWBBVV95cUxPLVBtRGREcmtZblA0Z2NvcDFYVnZBRm9EQk1uNFNHblI4cy1ZMWZDOWFIOGI2ZXA3a0ZiX0t2MThlZlRFY0xUWHZURl85R2FUbUYwTVNkVFZSMUQ1QXUzY2c?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "대구·경북 흐리고 비 또는 눈…낮 최고 7도 - 연합뉴스",
+    "snippet": "发布时间: Sat, 19 Dec 2026 21:28:18 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1MWHhVTXMyU3A4Q0h0WnlsaE9HbV9FN19WRm9MaWR1ZlJjYXhZMWltaG5XcmQwRjJvdGZxTXYxLVlMRTU0RHN0YXZKQldzYUtOQmd1YVYwYUxQT0HSAWBBVV95cUxPLVBtRGREcmtZblA0Z2NvcDFYVnZBRm9EQk1uNFNHblI4cy1ZMWZDOWFIOGI2ZXA3a0ZiX0t2MThlZlRFY0xUWHZURl85R2FUbUYwTVNkVFZSMUQ1QXUzY2c?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892914+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiW0FVX3lxTE9udU1pUlpPaXVZMnphMXVZeElqMVJJcGFiQ1pIYkhMeDM3YUNaSW5nODRDVUk4NHBaUjFmU0tMX2RzRldOM082OWQwWkYxaG82NTNQRVJGUkZxNUnSAWBBVV95cUxQV1hhTmRNblQwVzhHQVFYajI4enRWc2JkdWliQ2l4dVNZY0lMX2IwVEJaVFZ2dVdJSkcyTzZNaUFUemNPMkxkVG1WLUFQelhxa3Y3NWFiSnpMYkVyUkJsQUM?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "한밤 서울 서대문구 아파트서 불…주민 43명 대피 - 연합뉴스",
+    "snippet": "发布时间: Sat, 19 Dec 2026 21:08:58 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE9udU1pUlpPaXVZMnphMXVZeElqMVJJcGFiQ1pIYkhMeDM3YUNaSW5nODRDVUk4NHBaUjFmU0tMX2RzRldOM082OWQwWkYxaG82NTNQRVJGUkZxNUnSAWBBVV95cUxQV1hhTmRNblQwVzhHQVFYajI4enRWc2JkdWliQ2l4dVNZY0lMX2IwVEJaVFZ2dVdJSkcyTzZNaUFUemNPMkxkVG1WLUFQelhxa3Y3NWFiSnpMYkVyUkJsQUM?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892917+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtMndRZkJtd0RmdkJWNEhzeWZEb2lNTmtJMnktQ0pFUmwwSnNoNERWVHZIdWhHTUExZEZ5RnE0M0NJaTlIWkRxUEFDWDZRblZOTTBvSGYzbExLZWc?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "광주 말바우시장 상인 만난 김민석 대표 - 연합뉴스",
+    "snippet": "发布时间: Sat, 19 Dec 2026 05:41:55 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBtMndRZkJtd0RmdkJWNEhzeWZEb2lNTmtJMnktQ0pFUmwwSnNoNERWVHZIdWhHTUExZEZ5RnE0M0NJaTlIWkRxUEFDWDZRblZOTTBvSGYzbExLZWc?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892919+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMickFVX3lxTE5MRjl1SWJBdmtvZ0ttYlRRel93VEdmTUhUcmkyTEx6RDRlQW5waDNyNU1IZUtuS0JrcWlQaVQxVGdValVmXzY0U042Ukl0OVhTU3hXSk8ybGVMd094cEFidGlsaDdOVFJVVEtXLUZ0SlNWUQ?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "BTS “무분별 폭력 희생 안 돼”…‘뉴욕 지하철 사망’ 재키 량 추모 - 한겨레",
+    "snippet": "发布时间: Sat, 19 Dec 2026 07:12:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMickFVX3lxTE5MRjl1SWJBdmtvZ0ttYlRRel93VEdmTUhUcmkyTEx6RDRlQW5waDNyNU1IZUtuS0JrcWlQaVQxVGdValVmXzY0U042Ukl0OVhTU3hXSk8ybGVMd094cEFidGlsaDdOVFJVVEtXLUZ0SlNWUQ?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892921+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMingFBVV95cUxPT2NkdnktaTdtcmFGNExiRTRQSE1EdU5mNWo1cGZKcnNmcGxVQU5OTlZwUHVPLWJCUVRqOGJNckRlV1FOaTBlaDJIRXJpUE14eFZ2ekhrcmYzS0lEb2dmVXNfWlBFczNyNnRrdHE5T2ZoY21BVTVqZWVwVnRrd3BfOXFvd01CaVlQZVNzc0dBdUNTTVpESmE1OEhDaUNsZ9IBsgFBVV95cUxPZmhuc0x3T2dhQk92a1Y2UlRkbF9paDBVLWtROTJXaXVNMVRYbXJkM0dLT2xoNzRSNk8xd3VLT2daOFgzUlFLRmdlUVdlZl9PUHB2LUxoVm5ibkQwb1lHZGxlOVkwWmRnYmR1V1poRkxOd256MzZqaEItcUZpZmNWTmhNNDFYQjAzREpYSWtTQlZwejFrRFJ0ZGU1MHQzMjFiTWpfaEoxVmw1OXJSZ0RzWnNn?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "美, 세르비아 공장 폭발 배후로 러시아 지목… 우크라이나 무기 지원 보복 정황 - Chosunbiz",
+    "snippet": "发布时间: Sat, 19 Dec 2026 23:22:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMingFBVV95cUxPT2NkdnktaTdtcmFGNExiRTRQSE1EdU5mNWo1cGZKcnNmcGxVQU5OTlZwUHVPLWJCUVRqOGJNckRlV1FOaTBlaDJIRXJpUE14eFZ2ekhrcmYzS0lEb2dmVXNfWlBFczNyNnRrdHE5T2ZoY21BVTVqZWVwVnRrd3BfOXFvd01CaVlQZVNzc0dBdUNTTVpESmE1OEhDaUNsZ9IBsgFBVV95cUxPZmhuc0x3T2dhQk92a1Y2UlRkbF9paDBVLWtROTJXaXVNMVRYbXJkM0dLT2xoNzRSNk8xd3VLT2daOFgzUlFLRmdlUVdlZl9PUHB2LUxoVm5ibkQwb1lHZGxlOVkwWmRnYmR1V1poRkxOd256MzZqaEItcUZpZmNWTmhNNDFYQjAzREpYSWtTQlZwejFrRFJ0ZGU1MHQzMjFiTWpfaEoxVmw1OXJSZ0RzWnNn?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892923+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCZm9oYVlzMDhyM2tsa3FrU1BIZk14OGhiMTd0OTc5VTNhVzhKQl9uNzJnR0x1QV8weXQ2d2RndnA0QkNEVy1LNEo3eTRZVVcxOUlFNVlSVENILTDSAWBBVV95cUxNcXdvSk5XVHRWbGg4SWZYUmNtZG9sZG9qUlFJNjRzdWNVUDZvTEZwYWYxeDNDNktLMmpXSzA2UlE5WXFsYlp4RFlBQTVPT21kd0QtSjR3QlkyTm1ObnVsX1I?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "[특파원 시선] 내년 G7 정상회의도 트럼프 리조트서 열릴까 - 연합뉴스",
+    "snippet": "发布时间: Sat, 19 Dec 2026 22:00:03 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTFBCZm9oYVlzMDhyM2tsa3FrU1BIZk14OGhiMTd0OTc5VTNhVzhKQl9uNzJnR0x1QV8weXQ2d2RndnA0QkNEVy1LNEo3eTRZVVcxOUlFNVlSVENILTDSAWBBVV95cUxNcXdvSk5XVHRWbGg4SWZYUmNtZG9sZG9qUlFJNjRzdWNVUDZvTEZwYWYxeDNDNktLMmpXSzA2UlE5WXFsYlp4RFlBQTVPT21kd0QtSjR3QlkyTm1ObnVsX1I?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892926+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMidkFVX3lxTE16Nzg5Z1B2RDBSX3BNRC1sN3BlNDUtTklLRmktaHhxNF9nVUFDSnluTEhDeF9jVGVYTjk0c01GTHViaVhQUy15WVhEeFEzQ2pNVE8xaU1mbkZkZFJsVXlfYWxua25scVI3R0dnSmV4elBISVhMR1HSAXZBVV95cUxNWVBURG8xOU41dVVfeEFIQ2xlbWwtejB0X2IwZ1pTWndPYUp3Mk1MaEdYNTZxdXdDcnZxdDVTQzNiSzMtVDk0MzFyZDZ3N3NnZkd3T2tjUlVYcFNuT1prZzU4d2tjZF8wcFlNbXFuWEJXUFQzWHpB?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "유엔 사무총장 선출 실패‥65년 만에 '임시 대행 체제' - MBC 뉴스",
+    "snippet": "发布时间: Sat, 19 Dec 2026 08:03:07 GMT",
+    "url": "https://news.google.com/rss/articles/CBMidkFVX3lxTE16Nzg5Z1B2RDBSX3BNRC1sN3BlNDUtTklLRmktaHhxNF9nVUFDSnluTEhDeF9jVGVYTjk0c01GTHViaVhQUy15WVhEeFEzQ2pNVE8xaU1mbkZkZFJsVXlfYWxua25scVI3R0dnSmV4elBISVhMR1HSAXZBVV95cUxNWVBURG8xOU41dVVfeEFIQ2xlbWwtejB0X2IwZ1pTWndPYUp3Mk1MaEdYNTZxdXdDcnZxdDVTQzNiSzMtVDk0MzFyZDZ3N3NnZkd3T2tjUlVYcFNuT1prZzU4d2tjZF8wcFlNbXFuWEJXUFQzWHpB?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892928+00:00"
+  },
+  {
+    "id": "google_trends_kr:https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5",
+    "source": "google_trends_kr",
+    "region": "KR",
+    "keyword": "KR 실시간 토픽",
+    "title": "'산타랠리' 시동 거는 코스피…증권가 \"5800선 간다\" [주간전망] - 한국경제",
+    "snippet": "发布时间: Sat, 19 Dec 2026 22:26:07 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1wMmN1a0owUEJLX1o2Rm9jSEw1RG1rdnoxanBYOTRVWXIyU2V3a3ZXVFZOLWttazNoZ1doX0lLZWJFaTRBMlBvTXIyeFVlbnR3cVh2T1R0RHM1QQ?oc=5",
+    "collected_at": "2026-12-20T00:39:09.892930+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VX2IwdmFtbU5qeFRWQzJwd1l0dUNnbHdQcDA4TkFtb2U5Y1JsWE9PV3FtdWZlb3licFlrbEFGT3dwcUd0RWtqMW1Jc2lxWUlUZGc?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 영상 템플릿",
+    "title": "HitPaw Edimakor, 크리스마스·새해 맞아 최대 67% 할인 혜택 제공 - AI경기방송",
+    "snippet": "发布时间: Fri, 18 Dec 2026 00:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE9VX2IwdmFtbU5qeFRWQzJwd1l0dUNnbHdQcDA4TkFtb2U5Y1JsWE9PV3FtdWZlb3licFlrbEFGT3dwcUd0RWtqMW1Jc2lxWUlUZGc?oc=5",
+    "collected_at": "2026-12-20T00:39:10.315621+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDMFlod00yRU52dERBMVh1OG1zamVJWV9NRmFuX3JXQlJ6OXE3b2FpSzlKcW1vbTAwd180clBoWk5FZlk1a0VwRGxZNDNnVmUwTlFEMw?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 영상 템플릿",
+    "title": "버즈니 핏클, 옷 사진 한 장으로 AI 홍보영상 제작 - AI 매터스",
+    "snippet": "发布时间: Wed, 07 Oct 2026 07:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBDMFlod00yRU52dERBMVh1OG1zamVJWV9NRmFuX3JXQlJ6OXE3b2FpSzlKcW1vbTAwd180clBoWk5FZlk1a0VwRGxZNDNnVmUwTlFEMw?oc=5",
+    "collected_at": "2026-12-20T00:39:10.315669+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NRUNLZTB6WW1LLTl3Skl2UjREZHE2bXE4bWxRYTBkZ3Jxbnk2RHY1RUVIOGZIc3RFYjNzdnp0Z0ZJaXExdURYekZ3OC1xQmdkVDVEckM4aDdnT1VsQlNmNW5xZXRld9IBakFVX3lxTFBWUExCd195MFlUdEtVMUlLNVhuOWRpRDB5X3Y2VHA2SVA0d0hvTzQ4bWh2ZDNWa1JVZTJQdXNHRHhQOUZMQmtXWGpOYWlLMmJJTFR3NFpPVWtvLVpqZHFmMkM4ZFRpQmVXZmc?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 비디오 템플릿",
+    "title": "HitPaw Edimakor, V5.4.0 출시… AI 영상 기능 강화 - 글로벌 비즈 뉴스",
+    "snippet": "发布时间: Fri, 27 Nov 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiZkFVX3lxTE9NRUNLZTB6WW1LLTl3Skl2UjREZHE2bXE4bWxRYTBkZ3Jxbnk2RHY1RUVIOGZIc3RFYjNzdnp0Z0ZJaXExdURYekZ3OC1xQmdkVDVEckM4aDdnT1VsQlNmNW5xZXRld9IBakFVX3lxTFBWUExCd195MFlUdEtVMUlLNVhuOWRpRDB5X3Y2VHA2SVA0d0hvTzQ4bWh2ZDNWa1JVZTJQdXNHRHhQOUZMQmtXWGpOYWlLMmJJTFR3NFpPVWtvLVpqZHFmMkM4ZFRpQmVXZmc?oc=5",
+    "collected_at": "2026-12-20T00:39:11.481133+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiakFVX3lxTE5KQTZrTW5ieEtpaHhNSFZJZ1ZxZzYwWXhGeDRfaGl2bmxPcjdRZFNobl9CU1FtVHFIR3RfSGdJbXFGdmRxQUZPQ0hjQzE4M2xHM3lrMlNIVmhKMk5YVmoyYXpqYjZEOWlkSFE?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 비디오 템플릿",
+    "title": "사진 1장이 2분짜리 마케팅 영상으로, 생성AI가 제작 시간과 비용 절감 - 지티티코리아",
+    "snippet": "发布时间: Tue, 23 Sep 2025 07:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE5KQTZrTW5ieEtpaHhNSFZJZ1ZxZzYwWXhGeDRfaGl2bmxPcjdRZFNobl9CU1FtVHFIR3RfSGdJbXFGdmRxQUZPQ0hjQzE4M2xHM3lrMlNIVmhKMk5YVmoyYXpqYjZEOWlkSFE?oc=5",
+    "collected_at": "2026-12-20T00:39:11.481159+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JYzNvWFhab2tUX1NYTU5IbHZDUkdnc3poTERiUG9fZGpCQTRIOW43X25ueGkwY3dtTmZJMlFYN3JQeGtCRzFaSnRDMWpsYUVxX1lUTnh2Z2dOcDjSAWBBVV95cUxOcDh4UWhCaXQ4ZXRETkxaWkR2ak5ZbWFwMVhJbHRGcXBQQTlfcU1RcmtiLXJXVG9wd3QzbDJVeExRZVZ0Mkh6SnVqdFhNQkZUUVEzVzRJSUVBd2NkS2lHb1Q?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 이펙트",
+    "title": "한은 \"AI로 아낀 업무시간 2.4배로…생산성 효과는 제한적\" - 연합뉴스",
+    "snippet": "发布时间: Tue, 17 Nov 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiW0FVX3lxTE1JYzNvWFhab2tUX1NYTU5IbHZDUkdnc3poTERiUG9fZGpCQTRIOW43X25ueGkwY3dtTmZJMlFYN3JQeGtCRzFaSnRDMWpsYUVxX1lUTnh2Z2dOcDjSAWBBVV95cUxOcDh4UWhCaXQ4ZXRETkxaWkR2ak5ZbWFwMVhJbHRGcXBQQTlfcU1RcmtiLXJXVG9wd3QzbDJVeExRZVZ0Mkh6SnVqdFhNQkZUUVEzVzRJSUVBd2NkS2lHb1Q?oc=5",
+    "collected_at": "2026-12-20T00:39:13.815940+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiakFVX3lxTE1EMkJOc0NNeUJLVWVuQUlKUldqcEt3VksxWElFQUJ1M2NYemk5SVVzYmRDeDFfZzM4b2cxLUl4bm92THdZRU5iUmFFMzBaVWFYcnhzaEEwT3RqTUxWazZQRlA0TklPUDBGUEE?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 이펙트",
+    "title": "복지부, 의료기관 운영 AI도 성과보상 검토...“효과 확인되면 신속 지급” - 의학신문",
+    "snippet": "发布时间: Wed, 18 Nov 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1EMkJOc0NNeUJLVWVuQUlKUldqcEt3VksxWElFQUJ1M2NYemk5SVVzYmRDeDFfZzM4b2cxLUl4bm92THdZRU5iUmFFMzBaVWFYcnhzaEEwT3RqTUxWazZQRlA0TklPUDBGUEE?oc=5",
+    "collected_at": "2026-12-20T00:39:13.815946+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMifEFVX3lxTE9Vd3o5TU42SVowbHZhNU5wWGlPOVFPS00zRzZYQl9vcHlGR05UZ1JRd0dJNnNKR0w0dk1QdlZtbnR4akxJMl9TVjA2MGd3OTE0OHl0czNMZ3llWHR2UWJlYWRpZkJLT1FOTk94Q3VaSl93WFFVMXdWbFlCMEw?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 밈",
+    "title": "황희 ‘버스하우스’에 AI 밈까지 등장…野 “기괴·우롱·공급 없다는 자백” - 서울신문",
+    "snippet": "发布时间: Sun, 09 Aug 2026 07:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9Vd3o5TU42SVowbHZhNU5wWGlPOVFPS00zRzZYQl9vcHlGR05UZ1JRd0dJNnNKR0w0dk1QdlZtbnR4akxJMl9TVjA2MGd3OTE0OHl0czNMZ3llWHR2UWJlYWRpZkJLT1FOTk94Q3VaSl93WFFVMXdWbFlCMEw?oc=5",
+    "collected_at": "2026-12-20T00:39:15.147893+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MbF9VaUM5ZVkxR1JnMjNBcVc1ZF9kaFd5aUNBVmgxVzJ1R0dVWjhFVVJVcm1fVFNudUZqYldlS0xRS215bm5RRDJtNjA5LXVSUDVpaElrM1J1WFJ6ZHZXU2Fld1A3R05O?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "AI 합성 영상",
+    "title": "“AI 합성 아니야?” 문세윤, 김연자 댄서 된 영상에 ‘놀토’ 초토화 - 뉴스엔",
+    "snippet": "发布时间: Sat, 19 Dec 2026 21:24:04 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE1MbF9VaUM5ZVkxR1JnMjNBcVc1ZF9kaFd5aUNBVmgxVzJ1R0dVWjhFVVJVcm1fVFNudUZqYldlS0xRS215bm5RRDJtNjA5LXVSUDVpaElrM1J1WFJ6ZHZXU2Fld1A3R05O?oc=5",
+    "collected_at": "2026-12-20T00:39:16.436141+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xMEFIcjN4YVYwc2dyaHJBeTg1TnBTNDg5STIzcXBTRnhlZFl2b2cwUk9HTGM5a0pLdDlMTnJ1MUYydw?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "ai video template",
+    "title": "깃허브 스타 11만 저장소의 스킬 | design-taste-frontend로 AI 홈페이지 템플릿 느낌 줄이기 - YouTube",
+    "snippet": "发布时间: Mon, 16 Nov 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiQkFVX3lxTE0xMEFIcjN4YVYwc2dyaHJBeTg1TnBTNDg5STIzcXBTRnhlZFl2b2cwUk9HTGM5a0pLdDlMTnJ1MUYydw?oc=5",
+    "collected_at": "2026-12-20T00:39:17.599099+00:00"
+  },
+  {
+    "id": "keyword_search_kr:https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvS0J4ck0tYk9CdHZfdXFDeWtHZlFMV3p1Sm10aEg0X3UtbmhWZWgzU0tPU21HSXVmVnp2UHM0ZnBVMnEyaFBZSGZuSVF4UTMzd0wxOWNEMWxfNllsZ1E5MzRwN2xQSmhO?oc=5",
+    "source": "keyword_search_kr",
+    "region": "KR",
+    "keyword": "ai effect tiktok",
+    "title": "틱톡, 유럽서 연령 확인 체계 손본다…AI 감지 기술 순차 도입 - 임팩트온",
+    "snippet": "发布时间: Mon, 19 Jan 2026 08:00:00 GMT",
+    "url": "https://news.google.com/rss/articles/CBMiaEFVX3lxTFBvS0J4ck0tYk9CdHZfdXFDeWtHZlFMV3p1Sm10aEg0X3UtbmhWZWgzU0tPU21HSXVmVnp2UHM0ZnBVMnEyaFBZSGZuSVF4UTMzd0wxOWNEMWxfNllsZ1E5MzRwN2xQSmhO?oc=5",
+    "collected_at": "2026-12-20T00:39:18.896334+00:00"
+  },
+  {
     "id": "google_trends_kr:https://news.google.com/rss/articles/CBMib0FVX3lxTE9YQWNQNmdaY0t3YS1WU0t3cDVBMnZDZ09rYzRRc2N4QjJWT0kzZWxxYkhfNlF5RFFKVVVydnEwUG00RGUxMWFuZmJGZDVFYlBNV0hSVjZaaWZVdUE2U3d5bG9oVUJmNUgwcldMM1FFbw?oc=5",
     "source": "google_trends_kr",
     "region": "KR",
